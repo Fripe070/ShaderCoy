@@ -30,6 +30,8 @@
 		]}
 		onclick={() => (isPlaying = !isPlaying)}
 		title={isPlaying ? "Pause" : "Play"}
+		role="switch"
+		aria-checked={isPlaying}
 	>
 		<iconify-icon icon={isPlaying ? "material-symbols:pause" : "material-symbols:play-arrow"}
 		></iconify-icon>
