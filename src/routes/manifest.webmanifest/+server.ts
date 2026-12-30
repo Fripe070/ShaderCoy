@@ -1,4 +1,4 @@
-import { webManifest } from "$lib/components/MetaTags.svelte";
+import { webManifest } from "#lib/components/MetaTags.svelte";
 
 export const prerender = true;
 

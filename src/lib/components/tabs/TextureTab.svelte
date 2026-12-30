@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { appState } from "$lib/state.svelte.js";
+	import { appState } from "#lib/state.svelte.js";
 	import { flip } from "svelte/animate";
-	import type { Texture } from "$lib/resources/texture/datatypes.js";
+	import type { Texture } from "#lib/resources/texture/datatypes.js";
 	import TextureRenderer from "../TextureRenderer.svelte";
 
 	const maxFragTextures: number = $derived.by(() => {

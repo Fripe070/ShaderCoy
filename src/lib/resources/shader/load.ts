@@ -1,10 +1,9 @@
-import { CoyErrorReport, CoyReportedError } from "$lib/errors.js";
+import { CoyErrorReport, CoyReportedError } from "#lib/errors.js";
 import { VERTEX_SCHEMA } from "../model/datatypes.js";
 import { UNIFORM_NAMES, CoyShader } from "./datatypes.js";
 
 export type ShaderStage =
-	| WebGLRenderingContext["VERTEX_SHADER"]
-	| WebGLRenderingContext["FRAGMENT_SHADER"];
+	WebGLRenderingContext["VERTEX_SHADER"] | WebGLRenderingContext["FRAGMENT_SHADER"];
 
 function compileShader(
 	glCtx: WebGLRenderingContext,

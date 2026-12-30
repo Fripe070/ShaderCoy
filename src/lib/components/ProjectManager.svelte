@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { appState, defaultSaveState } from "$lib/state.svelte.js";
-	import { deepClone } from "$lib/utils.svelte.js";
+	import { appState, defaultSaveState } from "#lib/state.svelte.js";
+	import { deepClone } from "#lib/utils.svelte.js";
 	import DropdownPicker, { type DropdownElement } from "./generic/DropdownPicker.svelte";
 
 	const elements: DropdownElement[] = [
@@ -93,7 +93,7 @@
 	let loadProgress = $state(0);
 </script>
 
-<DropdownPicker title="" showTitle={false} {elements}>
+<DropdownPicker label="" showLabel={false} {elements}>
 	{#snippet buttonChildren()}
 		<iconify-icon icon="material-symbols:file-copy" class="z-10"></iconify-icon>
 		<div

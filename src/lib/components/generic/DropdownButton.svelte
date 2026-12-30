@@ -1,7 +1,3 @@
-<script lang="ts" module>
-	let dropdownIdCounter = 0;
-</script>
-
 <script lang="ts">
 	import { autoUpdate, computePosition, flip, shift, size, type Placement } from "@floating-ui/dom";
 	import { type Snippet } from "svelte";
@@ -26,7 +22,8 @@
 		button?: HTMLButtonElement;
 	} = $props();
 
-	const elementId = `dropdown-popover-${++dropdownIdCounter}`;
+	const uid = $props.id();
+	const elementId = `dropdown-popover-${uid}`;
 	let dropdown: HTMLDivElement;
 
 	let top: number = $state(0);

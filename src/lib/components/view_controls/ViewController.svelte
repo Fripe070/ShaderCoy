@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { type Snippet } from "svelte";
-	import { type SaveData } from "$lib/state.svelte.js";
+	import { type SaveData } from "#lib/state.svelte.js";
 	import { type CameraController } from "./ViewController.js";
 	import staticCameraController from "./StaticViewController.svelte.js";
 	import orbitCameraController from "./OrbitViewController.svelte.js";

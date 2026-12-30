@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { appState } from "$lib/state.svelte.js";
-	import { canUseLocalStorage } from "$lib/utils.svelte.js";
-	import DropdownPicker from "./generic/DropdownPicker.svelte";
+	import { appState } from "#lib/state.svelte.js";
+	import { canUseLocalStorage } from "#lib/utils.svelte.js";
+	import DropdownPicker, { type DropdownElement } from "./generic/DropdownPicker.svelte";
 	import { THEMES, type ThemeElement } from "./ThemeLoader.svelte";
 
 	let elements: ThemeElement[] = Object.entries(THEMES).map(([id, name]) => ({
@@ -16,7 +16,7 @@
 	}));
 </script>
 
-{#snippet elementSnippet(element: ThemeElement)}
+{#snippet elementSnippet(element: DropdownElement)}
 	<div
 		class={[
 			"flex h-full w-full flex-row items-center gap-1 px-1",
@@ -31,8 +31,8 @@
 {/snippet}
 
 <DropdownPicker
-	title="Select App Theme"
-	showTitle={false}
+	label="Select App Theme"
+	showLabel={false}
 	icon="material-symbols:format-paint"
 	{elements}
 	{elementSnippet}

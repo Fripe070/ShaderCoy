@@ -1,10 +1,9 @@
 <script lang="ts">
-	import { appState } from "$lib/state.svelte.js";
+	import { appState } from "#lib/state.svelte.js";
 	import { onMount } from "svelte";
 	import initAssimp from "assimpts";
-	import PreviewPanel from "$lib/components/PreviewPanel.svelte";
-	import ThemePicker from "$lib/components/ThemePicker.svelte";
-	import SaveStateMessageListener from "$lib/components/SaveStateMessageListener.svelte";
+	import PreviewPanel from "#lib/components/PreviewPanel.svelte";
+	import SaveStateMessageListener from "#lib/components/SaveStateMessageListener.svelte";
 
 	onMount(() => {
 		initAssimp()

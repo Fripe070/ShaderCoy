@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { appState } from "$lib/state.svelte.js";
+	import { appState } from "#lib/state.svelte.js";
 	import { onMount } from "svelte";
 	import initAssimp from "assimpts";
-	import DragPanes from "$lib/components/generic/DragPanes.svelte";
-	import PreviewPanel from "$lib/components/PreviewPanel.svelte";
-	import EditingPanel from "$lib/components/EditingPanel.svelte";
-	import { isSmallScreen } from "$lib/utils.svelte.js";
-	import { loadModelPrimitive } from "$lib/components/ModelSelector.svelte";
-	import SaveStateMessageListener from "$lib/components/SaveStateMessageListener.svelte";
+	import DragPanes from "#lib/components/generic/DragPanes.svelte";
+	import PreviewPanel from "#lib/components/PreviewPanel.svelte";
+	import EditingPanel from "#lib/components/EditingPanel.svelte";
+	import { isSmallScreen } from "#lib/utils.svelte.js";
+	import { loadModelPrimitive } from "#lib/components/ModelSelector.svelte";
+	import SaveStateMessageListener from "#lib/components/SaveStateMessageListener.svelte";
 
 	const setup = async () => {
 		appState.ephemeral.assimpInstance = await initAssimp();

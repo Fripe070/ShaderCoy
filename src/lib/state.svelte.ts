@@ -1,8 +1,8 @@
-import type { Model } from "$lib/resources/model/datatypes.js";
+import type { Model } from "#lib/resources/model/datatypes.js";
 import type { MainModule as AssimpTSModule } from "assimpts";
 
-import defaultVertSource from "$lib/shaders//defaultVert.glsl?raw";
-import defaultFragSource from "$lib/shaders//defaultFrag.glsl?raw";
+import defaultVertSource from "#lib/shaders//defaultVert.glsl?raw";
+import defaultFragSource from "#lib/shaders//defaultFrag.glsl?raw";
 import type { CoyErrorLogs } from "./errors.js";
 import { deepClone, deepFreeze } from "./utils.svelte.js";
 import type { Texture, TextureInstance } from "./resources/texture/datatypes.js";
@@ -92,8 +92,8 @@ $effect.root(() => {
 		).then(() => {
 			if (thisDispatchTTimestamp > textureUpdatedTimestamp) return;
 			// To array in the correct order
-			appState.ephemeral.textureInstances = appState.save.textures.map(
-				(tex) => instanceMap.get(tex.id)!,
+			appState.ephemeral.textureInstances = appState.save.textures.map((tex) =>
+				instanceMap.get(tex.id)!,
 			);
 		});
 	});

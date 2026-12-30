@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { createShaderProgram } from "$lib/resources/shader/load.js";
-	import type { Texture, TextureInstance } from "$lib/resources/texture/datatypes.js";
-	import { loadTexture2D } from "$lib/resources/texture/load.js";
+	import { createShaderProgram } from "#lib/resources/shader/load.js";
+	import type { Texture, TextureInstance } from "#lib/resources/texture/datatypes.js";
+	import { loadTexture2D } from "#lib/resources/texture/load.js";
 	import { onMount } from "svelte";
 
 	let {

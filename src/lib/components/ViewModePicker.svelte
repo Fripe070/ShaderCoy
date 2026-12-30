@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, type SaveData } from "$lib/state.svelte.js";
+	import { appState, type SaveData } from "#lib/state.svelte.js";
 	import DropdownPicker from "./generic/DropdownPicker.svelte";
 
 	const elements = {
@@ -19,8 +19,8 @@
 </script>
 
 <DropdownPicker
-	title="Rendering Mode"
-	showTitle={false}
+	label="Rendering Mode"
+	showLabel={false}
 	icon={elements[appState.save.viewMode].icon}
 	elements={Object.entries(elements).map(([modelId, value]) => ({
 		...value,

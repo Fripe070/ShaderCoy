@@ -21,9 +21,9 @@
 </script>
 
 <script lang="ts">
-	import { type Mesh, type Model } from "$lib/resources/model/datatypes.js";
-	import { fileToAssimpFile, loadModel, stringToAssimpFile } from "$lib/resources/model/load.js";
-	import { appState } from "$lib/state.svelte.js";
+	import { type Model } from "#lib/resources/model/datatypes.js";
+	import { fileToAssimpFile, loadModel, stringToAssimpFile } from "#lib/resources/model/load.js";
+	import { appState } from "#lib/state.svelte.js";
 	import DropdownPicker, { type DropdownElement } from "./generic/DropdownPicker.svelte";
 
 	let { model: loadedModel = $bindable() }: { model: Model | null } = $props();

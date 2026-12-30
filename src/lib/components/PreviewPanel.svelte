@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Renderer from "$lib/components/Renderer.svelte";
-	import PlaybackControls from "$lib/components/PlaybackControls.svelte";
-	import { appState } from "$lib/state.svelte.js";
-	import type { CoyShader } from "$lib/resources/shader/datatypes.js";
-	import { loadCoyShader } from "$lib/resources/shader/load.js";
+	import Renderer from "#lib/components/Renderer.svelte";
+	import PlaybackControls from "#lib/components/PlaybackControls.svelte";
+	import { appState } from "#lib/state.svelte.js";
+	import type { CoyShader } from "#lib/resources/shader/datatypes.js";
+	import { loadCoyShader } from "#lib/resources/shader/load.js";
 	import ErrorReporter from "./ErrorReporter.svelte";
-	import { CoyErrorReport, CoyReportedError, hasErrors } from "$lib/errors.js";
+	import { CoyErrorReport, CoyReportedError, hasErrors } from "#lib/errors.js";
 	import ViewModePicker from "./ViewModePicker.svelte";
 	import DimensionsSelector from "./DimensionsSelector.svelte";
 	import ModelSelector from "./ModelSelector.svelte";

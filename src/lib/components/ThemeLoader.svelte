@@ -10,6 +10,7 @@
 		"nord-snow": "Nord Snow",
 		firefox: "Firefox",
 	} as const;
+
 	export interface ThemeElement {
 		name: string;
 		themeId: string;
@@ -19,8 +20,8 @@
 
 <script lang="ts">
 	import { onMount } from "svelte";
-	import { appState } from "$lib/state.svelte.js";
-	import { canUseLocalStorage } from "$lib/utils.svelte.js";
+	import { appState } from "#lib/state.svelte.js";
+	import { canUseLocalStorage } from "#lib/utils.svelte.js";
 	onMount(() => {
 		if (!canUseLocalStorage()) return;
 		const savedTheme = localStorage.getItem("theme");

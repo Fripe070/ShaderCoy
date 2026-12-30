@@ -23,11 +23,8 @@ jobs:
       - name: Install dependencies
         run: bun install
 
-      - name: Fix formatting
-        run: bun run format
-
-      - name: Fix linter issues
-        run: bun run lint:types:fix || true
+      - name: Fix formatting and lint
+        run: bun run fix
 
       - uses: stefanzweifel/git-auto-commit-action@v6
         id: auto-commit-action

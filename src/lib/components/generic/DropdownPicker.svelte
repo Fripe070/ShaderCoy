@@ -4,6 +4,7 @@
 		icon?: string;
 		callback: (event: MouseEvent) => Promise<void> | void;
 		class?: string | string[];
+		themeId?: string;
 	}
 </script>
 
@@ -22,7 +23,7 @@
 	}: {
 		elements: E[];
 		elementSnippet?: Snippet<[E]>;
-		children: Snippet;
+		children?: Snippet;
 		placement?: Placement;
 		showing?: boolean;
 		button?: HTMLButtonElement;

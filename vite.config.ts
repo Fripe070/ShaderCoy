@@ -1,11 +1,20 @@
+import staticAdapter from "@sveltejs/adapter-static";
+import { vitePreprocess } from "@sveltejs/vite-plugin-svelte";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vitest/config";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { lezer } from "@lezer/generator/rollup";
 
 export default defineConfig({
-	// eslint-disable-next-line @typescript-eslint/no-explicit-any
-	plugins: [tailwindcss() as any, sveltekit() as any, lezer()],
+	plugins: [
+		tailwindcss(),
+		sveltekit({
+			preprocess: vitePreprocess(),
+			compilerOptions: { runes: true },
+			adapter: staticAdapter({ fallback: "404.html" }),
+		}),
+		lezer(),
+	],
 	test: {
 		expect: { requireAssertions: true },
 		projects: [

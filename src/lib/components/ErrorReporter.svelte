@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { CoyErrorLogs } from "$lib/errors.js";
+	import type { CoyErrorLogs } from "#lib/errors.js";
 
 	let { errorLogs }: { errorLogs: CoyErrorLogs } = $props();
 </script>

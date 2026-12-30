@@ -4,10 +4,10 @@
 		VERTEX_SCHEMA,
 		VERTEX_VALUE_COUNT,
 		type MeshBuffers,
-	} from "$lib/resources/model/datatypes.js";
-	import { meshToBuffers } from "$lib/resources/model/load.js";
-	import { textureArrayName, type CoyShader } from "$lib/resources/shader/datatypes.js";
-	import type { TextureInstance } from "$lib/resources/texture/datatypes.js";
+	} from "#lib/resources/model/datatypes.js";
+	import { meshToBuffers } from "#lib/resources/model/load.js";
+	import { textureArrayName, type CoyShader } from "#lib/resources/shader/datatypes.js";
+	import type { TextureInstance } from "#lib/resources/texture/datatypes.js";
 	import { mat4 } from "gl-matrix";
 	import { onMount } from "svelte";
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { isSmallScreen } from "$lib/utils.svelte.js";
+	import { isSmallScreen } from "#lib/utils.svelte.js";
 	import { MediaQuery } from "svelte/reactivity";
 
 	let {

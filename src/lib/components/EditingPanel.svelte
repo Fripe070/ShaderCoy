@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ThemePicker from "$lib/components/ThemePicker.svelte";
+	import ThemePicker from "#lib/components/ThemePicker.svelte";
 	import tabs from "./tabs/index.js";
 	import ProjectManager from "./ProjectManager.svelte";
 

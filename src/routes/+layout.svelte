@@ -4,9 +4,9 @@
 	import "@fontsource/iosevka";
 	import "@fontsource-variable/inter";
 	import type { Attachment } from "svelte/attachments";
-	import { appState } from "$lib/state.svelte.js";
-	import ThemeLoader from "$lib/components/ThemeLoader.svelte";
-	import MetaTags from "$lib/components/MetaTags.svelte";
+	import { appState } from "#lib/state.svelte.js";
+	import ThemeLoader from "#lib/components/ThemeLoader.svelte";
+	import MetaTags from "#lib/components/MetaTags.svelte";
 
 	let { children } = $props();
 

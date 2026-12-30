@@ -1,7 +1,7 @@
 import { mat4, quat, vec2, vec3 } from "gl-matrix";
 import type { CameraController } from "./ViewController.js";
 import { SvelteMap } from "svelte/reactivity";
-import { noUnhandledCase } from "$lib/utils.svelte.js";
+import { noUnhandledCase } from "#lib/utils.svelte.js";
 
 const BASIS = {
 	forward: [0, 0, -1],
